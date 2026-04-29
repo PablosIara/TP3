@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+           <div class="primero">
+           <h1 class="t">CHARLY FLOW</h1>
+        </div>
+        <div class="primero">
+            <div class="segundo">  
+                <h2 class="titulo">Carlos Cruz</h2>
+                <h3 class="titulo">Cantante Colombiano de Reguetón</h3>
+            </div>
+          
+           <img class="im" src="img/charly.jpg" alt="Charly Flow" title="Carlos Cruz" width="250px">   
+        </div>
+        </header>
+    </nav>
+    <main>
+        <form> 
+            <div class="primero">
+                <div class="segundo">
+                    <label id="re" for="Nombre de usuario">Nombre de usuario</label>
+                    <input id="cuadrado" type="text" id="usuario" placeholder="fancharlyconelflooow">
+                    <br>
+                    <br>
+                    <label  id="re" for="Email">Email</label>
+                    <input id="cuadrado" type="email" id="email">
+                    <br>
+                    <br>
+                    <label id="re" for="contraseña">contraseña</label>
+                    <input id="cuadrado" type="password" id="contraseña">
+                    <br>
+                    <br>
+                    <label id="re" for="Fecha de Nacimiento">Fecha de Nacimiento</label>
+                    <input id="cuadrado" type="date" id="Fecha de Nacimiento"> 
+                </div>
+                <div class="segundo">
+                    <select id="cuadrado" id="re" name="Favorito" id="canciones">
+                        <option value="Reflejo">Reflejo</option>
+                        <option value="Perdóname">Perdóname</option>
+                        <option value="Cambios">Cambios</option>
+                        <option value="Mi Destino">Mi Destino</option>
+                        <option value="Porque Tú y Yo">Porque Tú y Yo</option>
+                        <option value="Depredador">Depredador</option>
+                    </select>
+                    <br>
+                    <br>
+                    <input  id="cuadrado" type="radio">
+                    <label id="re" for="Membresia Gratis">Membresia Gratis</label>
+                    <br>
+                    <br>
+                    <input id="cuadrado" type="radio">
+                    <label  id="re" for="Membresia Premium">Membresia Premium</label>
+                    <br>
+                    <br>
+                    <input id="cuadrado" type="checkbox" required>
+                    <label id="re" for="Acepto los términos">Acepto los términos</label>
+                </div>
+            </div>
+        
+            <br>
+           <button class="boton" type="submit". onclick="Registrarse()"> 
+            Enviar
+           </button>
+        </form>
+    </main>
+
+    <script src="Script.js"></script>
+    <footer>
+
+    </footer>
+    <h5>Iara Pablos</h5>
+</body>
+</html>
